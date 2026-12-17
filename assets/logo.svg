@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1281 Meeting Consultant logo">
+  <rect width="240" height="240" rx="48" fill="#170710"/>
+  <circle cx="120" cy="112" r="76" fill="none" stroke="#ec4899" stroke-width="10"/>
+  <circle cx="120" cy="112" r="76" fill="none" stroke="#f472b6" stroke-width="10" stroke-linecap="round" stroke-dasharray="478" stroke-dashoffset="150" transform="rotate(-90 120 112)"/>
+  <line x1="120" y1="112" x2="120" y2="66" stroke="#fdf2f8" stroke-width="9" stroke-linecap="round"/>
+  <line x1="120" y1="112" x2="152" y2="132" stroke="#fb7185" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="120" cy="112" r="9" fill="#f472b6"/>
+  <text x="120" y="222" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" font-weight="bold" fill="#f9a8d4">1281</text>
+</svg>
